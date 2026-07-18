@@ -2,6 +2,8 @@
 
 A conversational Retrieval-Augmented Generation (RAG) chatbot built with **Streamlit** and **LangChain**. Load a document — from a URL or by uploading a PDF — and chat with it. The bot remembers earlier turns in the conversation, so follow-up questions ("what about clause 3?") are understood in context rather than treated as one-off queries.
 
+**Live demo:** https://conversationalrag-document.streamlit.app/
+
 ## Features
 
 - **Two document sources** — paste a URL (PDF link or web page) or upload a PDF directly from your machine.
